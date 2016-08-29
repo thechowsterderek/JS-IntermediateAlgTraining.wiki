@@ -109,6 +109,7 @@ Convert a string to spinal case. Spinal case is all-lowercase-words-joined-by-da
 
 
 Test String
+
 "AllThe-small Things"// "all-the-small-things"
 
 
@@ -143,6 +144,7 @@ Translate the provided string to pig latin.
     }
 
 Test Strings(any word will do)
+
 "glove" // oveglay
 
 ### Binary Agents
