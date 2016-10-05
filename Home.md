@@ -117,7 +117,7 @@ Convert a string to spinal case. Spinal case is all-lowercase-words-joined-by-da
 
 **Review from me**
 
-Difficulty:2/5 **
+Difficulty: 2/5 **
 
 **My thoughts**
 After thinking it through, I figured the core problem can be fixed through regex, and it became easy after that.
