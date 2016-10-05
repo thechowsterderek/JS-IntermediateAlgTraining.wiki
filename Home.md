@@ -97,6 +97,14 @@ Test Strings(any number will do)
 3999 //"MMMCMXCIX"
 
 
+**Review from me**
+
+Difficulty:3/5 ***
+
+**My thoughts**
+Main problem was not understanding how roman numerals work.  After seeing a pattern on how roman numeral works, I decided to minus the biggest number of a roman letter as possible and keep decrementing until it reaches 0. 
+
+
 ### Spinal Case
 
 Convert a string to spinal case. Spinal case is all-lowercase-words-joined-by-dashes.
@@ -107,6 +115,12 @@ Convert a string to spinal case. Spinal case is all-lowercase-words-joined-by-da
                 .replace(/[_\s]+(?=[a-zA-Z])/g, '-').toLowerCase();
     }
 
+**Review from me**
+
+Difficulty:2/5 **
+
+**My thoughts**
+After thinking it through, I figured the core problem can be fixed through regex, and it became easy after that.
 
 Test String
 
@@ -143,6 +157,14 @@ Translate the provided string to pig latin.
       }
     }
 
+
+**Review from me**
+
+Difficulty:3/5 ***
+
+**My thoughts**
+I took this one step at a time.  I coded each rule on its own, so moving constants at the very end.  Each check condition eventually got fixed.  At the end a bug occurred where one answer passes two conditions which I fixed after figuring out where the problem was located
+
 Test Strings(any word will do)
 
 "glove" // oveglay
@@ -165,6 +187,15 @@ The binary string will be space separated.
       }
       return finalStr;
     }
+
+
+**Review from me**
+
+Difficulty:2.5/5 **
+
+**My thoughts**
+I decided to separate the task into two steps. At one step I will translate the binary strings into integers. After they were integers, I will look it up through charcode method to determine which letter it is and add it to the final string.
+
 
 Test Strings
 
